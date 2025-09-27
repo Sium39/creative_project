@@ -1,0 +1,6 @@
+Loaded contour data with 15 contours
+Successfully created curves in Blender
+Saved Blender scene as contours_imported.blend
+Loaded contour data with 15 contours
+Successfully created curves in Blender
+Saved Blender scene as contours_imported.blend
